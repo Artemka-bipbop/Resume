@@ -12,7 +12,7 @@
 <img src="Photos/file-002.png" width="700" alt ="Пример графика">
 
 ## 📄 Аналитика по регионам
-Список городов:
+Список городов: <br>
 [Воронеж](Photos/Voronezh.pdf)
 [Екатеринбург](Photos/EKB.pdf)
 [Казань](Photos/Kazan'.pdf)
