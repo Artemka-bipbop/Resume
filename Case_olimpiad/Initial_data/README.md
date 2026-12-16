@@ -1,6 +1,6 @@
 # Исходные данные — Online Olympiad Analysis
 
-[Скачать .csv файл](olympyad_results (1).csv)
+[Скачать .csv файл](olympyad_results(1).csv)
 
 ## О проекте
 
