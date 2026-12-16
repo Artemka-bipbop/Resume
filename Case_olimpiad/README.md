@@ -13,16 +13,16 @@
 
 ## 📄 Аналитика по регионам
 Список городов: <br>
-[Воронеж](Photos/Voronezh.pdf)
-[Екатеринбург](Photos/EKB.pdf)
-[Казань](Photos/Kazan'.pdf)
-[Краснодар](Photos/Krasnodar.pdf)
-[Москва](Photos/msk.pdf)
-[Новосибирск](Photos/nsb.pdf)
-[Пермь](Photos/perm'.pdf)
-[Ростов-на-Дону](Photos/Rostov.pdf)
-[Санкт-Петербург](Photos/SPB.pdf)
-[Уфа](Photos/ufa.pdf)
+[Воронеж](Photos/Voronezh.pdf) <br>
+[Екатеринбург](Photos/EKB.pdf) <br>
+[Казань](Photos/Kazan'.pdf) <br>
+[Краснодар](Photos/Krasnodar.pdf) <br>
+[Москва](Photos/msk.pdf) <br>
+[Новосибирск](Photos/nsb.pdf) <br>
+[Пермь](Photos/perm'.pdf) <br>
+[Ростов-на-Дону](Photos/Rostov.pdf) <br>
+[Санкт-Петербург](Photos/SPB.pdf) <br>
+[Уфа](Photos/ufa.pdf) <br>
 
 ## Используемые инструменты
 
