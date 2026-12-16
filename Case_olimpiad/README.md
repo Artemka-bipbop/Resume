@@ -8,8 +8,7 @@
 
 ## 📊 Результаты анализа
 
-<!-- [📄 Открыть полный PDF-отчёт](regional_analysis.pdf) -->
-<img src="photos/file-001.png" width="800" alt ="Пример графика">
+<img src="Photos/file-001.png" width="800" alt ="Пример графика">
 
 ## Используемые инструменты
 
