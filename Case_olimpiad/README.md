@@ -9,6 +9,8 @@
 
 ## 📊 Результаты анализа
 
+[Ссылка на результаты в формате .pdf](data/)
+
 <img src="Photos/file-001.png" width="700" alt ="Пример графика">
 <img src="Photos/file-002.png" width="700" alt ="Пример графика">
 
