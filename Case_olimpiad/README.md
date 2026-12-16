@@ -8,7 +8,8 @@
 
 ## 📊 Результаты анализа
 
-<img src="Photos/file-001.png" width="800" alt ="Пример графика">
+<img src="Photos/file-001.png" width="700" alt ="Пример графика">
+<img src="Photos/file-002.png" width="700" alt ="Пример графика">
 
 ## Используемые инструменты
 
