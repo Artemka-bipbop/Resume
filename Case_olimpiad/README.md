@@ -11,6 +11,19 @@
 <img src="Photos/file-001.png" width="700" alt ="Пример графика">
 <img src="Photos/file-002.png" width="700" alt ="Пример графика">
 
+## 📄 Аналитика по регионам
+Список городов:
+[Воронеж](Photos/Voronezh.pdf)
+[Екатеринбург](Photos/EKB.pdf)
+[Казань](Photos/Kazan'.pdf)
+[Краснодар](Photos/Krasnodar.pdf)
+[Москва](Photos/msk.pdf)
+[Новосибирск](Photos/nsb.pdf)
+[Пермь](Photos/perm'.pdf)
+[Ростов-на-Дону](Photos/Rostov.pdf)
+[Санкт-Петербург](Photos/SPB.pdf)
+[Уфа](Photos/ufa.pdf)
+
 ## Используемые инструменты
 
 - Python
