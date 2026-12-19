@@ -43,9 +43,8 @@ Blacklist/
 │   │
 │   ├── data logs.sql
 │   ├── orders.sql
-│   ├── customer_features.sql
-├── orders.sql
-├── customer_features.sql
+│   └── customer_features.sql
+├── code
 └── README.md
 ```
 
