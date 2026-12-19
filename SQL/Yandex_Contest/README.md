@@ -39,7 +39,11 @@
 ```text
 Blacklist/
 │
-├── logs.sql
+├── data
+│   │
+│   ├── data logs.sql
+│   ├── orders.sql
+│   ├── customer_features.sql
 ├── orders.sql
 ├── customer_features.sql
 └── README.md
