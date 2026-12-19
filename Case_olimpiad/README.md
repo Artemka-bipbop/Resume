@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![Project](https://img.shields.io/badge/Project-Data_Analytics-orange)
+![Project](https://img.shields.io/badge/Project-Data_Analytics-orange) <br>
 Задаение, посвящённое исследованию результатов выполнения 12 заданий участниками из разных регионов. <br>
 [Исходные данные](Initial_data/)
 
