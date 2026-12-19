@@ -41,10 +41,14 @@ Blacklist/
 │
 ├── data
 │   │
-│   ├── data logs.sql
+│   ├── logs.csv
+│   ├── orders.csv
+│   └── customer_ids.csv
+├── code
+│   │
+│   ├── logs.sql
 │   ├── orders.sql
 │   └── customer_features.sql
-├── code
 └── README.md
 ```
 
