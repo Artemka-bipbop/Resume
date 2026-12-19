@@ -1,5 +1,12 @@
 # 🛒 Имитационное моделирование работы кассовой зоны супермаркета
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-blueviolet)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Project](https://img.shields.io/badge/Project-Simulation-orange)
+<br>
 <p align="center">
   <strong>Система массового обслуживания с автоматическим управлением количеством касс</strong>
 
